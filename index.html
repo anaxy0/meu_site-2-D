@@ -1,0 +1,163 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão Segura | Combate e Prevenção ao Bullying Escolar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">CONEXÃO<span>SEGURA</span></a>
+            <nav class="nav-tabs" role="tablist" aria-label="Navegação Principal">
+                <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-visao-geral" id="btn-tab-visao-geral">Visão Geral</button>
+                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-pilares" id="btn-tab-pilares">Pilares</button>
+                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-metodologia" id="btn-tab-metodologia">Metodologia</button>
+                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-depoimentos" id="btn-tab-depoimentos">Depoimentos</button>
+                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-faq" id="btn-tab-faq">Dúvidas</button>
+            </nav>
+            <div class="accessibility-controls">
+                <button id="btn-decrease-font" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button id="btn-increase-font" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button id="btn-contrast" aria-label="Alternar alto contraste">👁️ Contraste</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ABA 1: VISÃO GERAL -->
+        <div id="tab-visao-geral" class="tab-content active" role="tabpanel" aria-labelledby="btn-tab-visao-geral">
+            <section class="hero">
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <span class="tagline">Ambiente Escolar Livre de Intimidação</span>
+                        <h1>Transforme sua escola em um refúgio de respeito, segurança e acolhimento</h1>
+                        <p>Implemente um programa científico e humanizado de combate ao bullying e ao cyberbullying. Proteja alunos, capacite educadores e envolva famílias com nossa metodologia reconhecida nacionalmente.</p>
+                        <div class="hero-cta">
+                            <a href="#agendamento" class="btn btn-primary btn-tab-trigger" data-target="tab-faq">Solicitar Diagnóstico Escolar Gratuito</a>
+                            <span class="scarcity-badge">⚡ Restam apenas 3 vagas de consultoria presencial para este mês</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container grid-2col">
+                    <div>
+                        <h2 class="section-title text-left">O Impacto Silencioso do Bullying nas Escolas</h2>
+                        <p class="mb-1">O bullying não é uma fase passageira ou uma simples provocação. Trata-se de uma violência sistemática que afeta o rendimento escolar, a saúde mental e o desenvolvimento socioemocional dos estudantes.</p>
+                        <p>Nosso programa atua na raiz do problema, promovendo a empatia, o diálogo aberto e a mediação preventiva antes que os conflitos se intensifiquem.</p>
+                    </div>
+                    <div class="stats-box">
+                        <div class="stat-item">
+                            <span class="stat-number">-88%</span>
+                            <span class="stat-label">Redução de Ocorrências Grave</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">+150</span>
+                            <span class="stat-label">Instituições Certificadas</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ABA 2: PILARES -->
+        <div id="tab-pilares" class="tab-content" role="tabpanel" aria-labelledby="btn-tab-pilares">
+            <section class="section">
+                <div class="container">
+                    <h2 class="section-title">Pilares de Ação Integrada</h2>
+                    <p class="section-subtitle">Uma abordagem 360° para engajar todos os agentes da comunidade escolar.</p>
+                    <div class="grid-cards">
+                        <div class="card">
+                            <h3>1. Conscientização de Alunos</h3>
+                            <p>Oficinas dinâmicas, teatro interativo e rodas de conversa sobre inteligência emocional, diversidade e uso responsável do ambiente digital.</p>
+                        </div>
+                        <div class="card">
+                            <h3>2. Capacitação do Corpo Docente</h3>
+                            <p>Treinamento prático para professores e funcionários identificarem sinais precoces e velados de violência física, verbal e psicológica.</p>
+                        </div>
+                        <div class="card">
+                            <h3>3. Engajamento Familiar</h3>
+                            <p>Encontros orientativos para pais e responsáveis, alinhando a conduta de apoio em casa com a disciplina positiva praticada na escola.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ABA 3: METODOLOGIA -->
+        <div id="tab-metodologia" class="tab-content" role="tabpanel" aria-labelledby="btn-tab-metodologia">
+            <section class="section">
+                <div class="container grid-2col">
+                    <div>
+                        <h2 class="section-title text-left">Nossa Metodologia Antibullying</h2>
+                        <ul class="benefits-list">
+                            <li><strong>Canal Anônimo de Escuta:</strong> Sistema seguro para denúncias de intimidação com garantia de não-retaliação.</li>
+                            <li><strong>Justiça Restaurativa:</strong> Protocolos avançados de mediação de conflitos focados em reparação e integração.</li>
+                            <li><strong>Compliance com a Lei 13.185:</strong> Adequação total às diretrizes federais do Programa de Combate à Intimidação Sistemática.</li>
+                            <li><strong>Relatórios de Clima Escolar:</strong> Métricas em tempo real sobre a convivência e bem-estar dos estudantes.</li>
+                        </ul>
+                    </div>
+                    <div class="card bg-alt-card">
+                        <h3>Implementação em 4 Passos</h3>
+                        <ol class="step-list">
+                            <li><strong>Diagnóstico:</strong> Aplicação de pesquisas anônimas com alunos e professores.</li>
+                            <li><strong>Treinamento:</strong> Workshops práticos com toda a equipe da escola.</li>
+                            <li><strong>Ação:</strong> Lançamento do Canal de Escuta e campanhas de empatia.</li>
+                            <li><strong>Monitoramento:</strong> Avaliação contínua de indicadores e suporte técnico.</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ABA 4: DEPOIMENTOS -->
+        <div id="tab-depoimentos" class="tab-content" role="tabpanel" aria-labelledby="btn-tab-depoimentos">
+            <section class="section">
+                <div class="container">
+                    <h2 class="section-title">Resultados na Voz da Comunidade</h2>
+                    <p class="section-subtitle">Veja como nossa intervenção transformou a rotina de diversas instituições.</p>
+                    <div class="carousel-wrapper">
+                        <button class="carousel-btn prev" id="carousel-prev" aria-label="Anterior">❮</button>
+                        <div class="carousel-container" id="carousel-container"></div>
+                        <button class="carousel-btn next" id="carousel-next" aria-label="Próximo">❯</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ABA 5: FAQ & AGENDAMENTO -->
+        <div id="tab-faq" class="tab-content" role="tabpanel" aria-labelledby="btn-tab-faq">
+            <section class="section">
+                <div class="container">
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                    <div class="accordion-container" id="accordion-container"></div>
+                </div>
+            </section>
+
+            <section id="agendamento" class="section cta-section">
+                <div class="container">
+                    <h2>Proteja sua instituição e salve o futuro dos seus alunos</h2>
+                    <p>Entre em contato hoje mesmo com nossa equipe de especialistas educacionais.</p>
+                    <a href="#" class="btn btn-primary btn-large">Agendar Apresentação do Programa</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Conexão Segura. Todos os direitos reservados. Por escolas mais humanas e acolhedoras.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
