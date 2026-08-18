@@ -1,38 +1,38 @@
 // script.js
 document.addEventListener('DOMContentLoaded', () => {
-    // Dados para Carrossel
+    // Depoimentos
     const depoimentos = [
         {
-            texto: "A Aura Élite superou todas as minhas expectativas. O atendimento VIP e a precisão do Lifting HD me devolveram a jovialidade de forma totalmente natural.",
-            autor: "Dra. Helena Silveira, Médica"
+            texto: "Após a implementação do programa, percebemos uma mudança radical na convivência entre os alunos. O clima escolar ficou visivelmente mais acolhedor e seguro.",
+            autor: "Profª. Maria Regina, Diretora Escolar"
         },
         {
-            texto: "O ambiente privativo e a tecnologia de ponta me deram total segurança. O resultado da harmonização ficou impecável e extremamente elegante.",
-            autor: "Beatriz M. Sampaio, Empresária"
+            texto: "As palestras e dinâmicas ensinaram meus filhos a identificar o bullying e saber como agir sem medo. É um projeto indispensável para qualquer escola.",
+            autor: "Carlos Eduardo, Pai de Aluno"
         },
         {
-            texto: "A melhor experiência em clínica de estética que já tive no Brasil e no exterior. O Protocolo Glow renovou minha pele já na primeira sessão.",
-            autor: "Carla V. Lemos, Arquiteta"
+            texto: "Aprendemos que atitudes de desrespeito não são 'brincadeiras'. A plataforma de escuta nos deu coragem para pedir ajuda e apoiar nossos colegas.",
+            autor: "Lucas A., Estudante do 9º ano"
         }
     ];
 
-    // Dados para FAQ Acordeão
+    // FAQ
     const faqData = [
         {
-            pergunta: "Como funciona a primeira consulta de avaliação?",
-            resposta: "Realizamos um mapeamento facial/corporal digital completo para identificar as necessidades únicas da sua pele e estruturar um plano de tratamento personalizado."
+            pergunta: "Para quais faixas etárias o programa é recomendado?",
+            resposta: "Possuímos módulos adaptados desde a Educação Infantil até o Ensino Médio, atendendo às especificidades do desenvolvimento de cada faixa etária."
         },
         {
-            pergunta: "Os procedimentos exigem tempo de recuperação (downtime)?",
-            resposta: "A maioria dos nossos protocolos utiliza tecnologias não invasivas de última geração, permitindo que você retorne às suas atividades sociais e profissionais imediatamente."
+            pergunta: "Como a escola acompanha os resultados das ações?",
+            resposta: "Fornecemos relatórios periódicos com indicadores de engajamento, número de atendimentos e índices de melhoria no clima escolar."
         },
         {
-            pergunta: "Qual é a política de privacidade e atendimento?",
-            resposta: "Oferecemos agenda privativa com horários espaçados para garantir total confidencialidade, além de salas VIP individuais de atendimento."
+            pergunta: "O programa está adequado à Lei do Bullying (Lei 13.185)?",
+            resposta: "Sim, todas as metodologias e materiais estão 100% alinhados com a legislação federal sobre a prevenção e o combate à intimidação sistemática."
         }
     ];
 
-    // Renderizar Carrossel
+    // Carrossel
     let currentSlide = 0;
     const carouselContainer = document.getElementById('carousel-container');
 
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
         renderCarousel();
     });
 
-    // Renderizar Acordeão
+    // Acordeão
     const accordionContainer = document.getElementById('accordion-container');
     function renderAccordion() {
         if (!accordionContainer) return;
@@ -78,10 +78,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 const item = button.parentElement;
                 const isActive = item.classList.contains('active');
                 
-                // Fechar todos
                 document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('active'));
                 
-                // Abrir o clicado se não estava ativo
                 if (!isActive) {
                     item.classList.add('active');
                 }
@@ -89,20 +87,20 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Acessibilidade: Tamanho de Fonte
+    // Acessibilidade: Tamanho da Fonte
     let fontScale = 16;
     const btnIncrease = document.getElementById('btn-increase-font');
     const btnDecrease = document.getElementById('btn-decrease-font');
 
     btnIncrease?.addEventListener('click', () => {
-        if (fontScale < 24) {
+        if (fontScale + 2 <= 24) {
             fontScale += 2;
             document.documentElement.style.fontSize = `${fontScale}px`;
         }
     });
 
     btnDecrease?.addEventListener('click', () => {
-        if (fontScale > 12) {
+        if (fontScale - 2 >= 12) {
             fontScale -= 2;
             document.documentElement.style.fontSize = `${fontScale}px`;
         }
