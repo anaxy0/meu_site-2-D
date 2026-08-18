@@ -1,21 +1,127 @@
+<!-- index.html -->
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>bullyng na escola</title>
+    <title>Aura Élite | Clínica de Estética Avançada e Bem-Estar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-  <body>
-    <h1> Bullying na Escola </h1> 
-    <p>Esse site tem como objetivo
-       Ajudar as pessoas a entenderem melhor o bullying, 
-       incentivar o respeito entre todos e mostrar a importância de denunciar 
-       e apoiar quem sofre com essa situação.
-       Informar e conscientizar as pessoas sobre esse problema, que afeta crianças, 
-       adolescentes e até adultos. 
-       Nele, os visitantes podem aprender o que é o bullying, conhecer os diferentes tipos (físico, 
-       verbal, psicológico e virtual), entender suas consequências e descobrir formas de prevenir e 
-       combater essa prática. Além disso, o site pode oferecer orientações para vítimas, familiares, 
-       professores e escolas,incentivando o respeito, a empatia e a convivência saudável entre todos.</p>
-   </body>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">AURA<span>ÉLITE</span></a>
+            <nav class="nav-menu">
+                <a href="#procedimentos">Procedimentos</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#depoimentos">Resultados</a>
+                <a href="#faq">Dúvidas</a>
+            </nav>
+            <div class="accessibility-controls">
+                <button id="btn-decrease-font" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button id="btn-increase-font" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button id="btn-contrast" aria-label="Alternar alto contraste">👁️ Contraste</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="tagline">Exclusividade & Ciência</span>
+                    <h1>A perfeição estética desenhada para a sua essência</h1>
+                    <p>Tratamentos faciais e corporais de alta precisão com tecnologia de ponta alemã. Vivencie uma experiência sensorial única e redefina sua juventude com naturalidade.</p>
+                    <div class="hero-cta">
+                        <a href="#agendamento" class="btn btn-primary">Agendar Consulta VIP</a>
+                        <span class="scarcity-badge">⚡ Apenas 4 vagas disponíveis para este mês</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="procedimentos" class="section">
+            <div class="container">
+                <h2 class="section-title">Procedimentos Exclusivos</h2>
+                <p class="section-subtitle">Protocolos personalizados desenvolvidos por médicos dermatologistas renomados.</p>
+                <div class="grid-cards">
+                    <div class="card">
+                        <h3>Lifting HD Sem Cortes</h3>
+                        <p>Ultrassom microfocado de última geração para rejuvenescimento profundo e estímulo de colágeno natural.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Harmonização Signature</h3>
+                        <p>Preenchimento de alta precisão focado na simetria e valorização dos contornos faciais com efeito natural.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Protocolo Glow Radiance</h3>
+                        <p>Terapia a laser combinada com ativos raros para renovação celular e iluminação imediata da pele.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diferenciais" class="section bg-alt">
+            <div class="container grid-2col">
+                <div>
+                    <h2 class="section-title text-left">Por que a Aura Élite é a escolha dos mais exigentes</h2>
+                    <ul class="benefits-list">
+                        <li><strong>Atendimento Privativo:</strong> Salas individuais com isolamento acústico e total privacidade.</li>
+                        <li><strong>Tecnologia Ouro:</strong> Equipamentos certificados pelas agências internacionais mais rigorosas.</li>
+                        <li><strong>Corpo Médico Exclusivo:</strong> Profissionais com especialização internacional e foco em naturalidade.</li>
+                        <li><strong>Acompanhamento 360°:</strong> Suporte pós-procedimento dedicado e contínuo.</li>
+                    </ul>
+                </div>
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span class="stat-number">+10k</span>
+                        <span class="stat-label">Procedimentos Realizados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">99.4%</span>
+                        <span class="stat-label">Satisfação dos Clientes</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section">
+            <div class="container">
+                <h2 class="section-title">Experiências Reais</h2>
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev" id="carousel-prev" aria-label="Anterior">❮</button>
+                    <div class="carousel-container" id="carousel-container"></div>
+                    <button class="carousel-btn next" id="carousel-next" aria-label="Próximo">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section bg-alt">
+            <div class="container">
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <div class="accordion-container" id="accordion-container"></div>
+            </div>
+        </section>
+
+        <section id="agendamento" class="section cta-section">
+            <div class="container">
+                <h2>Pronta para vivenciar sua melhor versão?</h2>
+                <p>Entre em contato com nossa equipe de concierge VIP e garanta seu horário.</p>
+                <a href="#" class="btn btn-primary btn-large">Falar com Concierge no WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Aura Élite Estética de Luxo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
